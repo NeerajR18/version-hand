@@ -24,3 +24,41 @@ In this, I also changed some positions of the switches like the Windows and Alt 
 Now I need to create a basic wiring diagram for this, then move on to case design.
 
 #### Time Taken - 30 minutes to set up the overall KLE layout and designing.
+
+## Journal 2
+
+Since there is no PCB Building, I straightaway need to move to CAD. I already had the .dxf made from the Swillkb plate generator tool from the layout I made in the Keyboard Layour Editor.
+
+I imported the dxf into fusion. Before this, I was researching about the hand-wired builds and found out that the official Planck repository has the same layout I am using, so for the screw holes, I went through it.
+
+My plate dxf
+
+<img width="1107" height="440" alt="image" src="https://github.com/user-attachments/assets/8222dac6-13ae-444e-9592-f35cf2b90d2f" />
+
+The stl from the repo
+
+<img width="1267" height="364" alt="image" src="https://github.com/user-attachments/assets/3a843423-c28d-4218-b431-8f2ab51b234f" />
+
+Then I started adding my screw holes.
+
+<img width="1109" height="488" alt="image" src="https://github.com/user-attachments/assets/7eb53ef3-d902-432e-b9b4-9b0e9c0ed930" />
+
+How I did this was make two horizontal lines with the switch hole distance, then make a perpendicular from the midpoint.
+
+After that, I took the midpoint of the perpendicular and made the circle there. Then used the center of the circle to make another smaller circle.
+
+<img width="313" height="279" alt="image" src="https://github.com/user-attachments/assets/d2bedd2c-64da-4fd2-830f-3277f6ae31bd" />
+
+I did the same for 5 more points
+
+<img width="853" height="348" alt="image" src="https://github.com/user-attachments/assets/4afb493b-5284-46d6-8fbf-5988bbca8152" />
+
+Then I extruded it. After looking at some tutorials and some discussion, I figured that a 3mm plate would work fine. So I extruded it to 3mm and then gave it a nice matte black color.
+
+<img width="801" height="571" alt="image" src="https://github.com/user-attachments/assets/a99b2898-3fd6-428d-9245-296bb6f1f5ae" />
+
+Now, I was worried that it would be a bit messy around the final swithes on the edge. The switch cutout is 14x14, and the actual switch casing is 15.6x15.6 mm which means 0.8mm on the side, the top view of the plate look pretty small but after some measurements there was plenty of space. 
+
+Now I need to design the bottom base, a wiring diagram and if possible a nice proto with some switches on.
+
+#### Time taken- 45 minutes to design the plate.
