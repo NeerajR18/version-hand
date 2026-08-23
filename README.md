@@ -48,3 +48,17 @@ The version-hand uses QMK firmware. The firmware is not fully developed, as laye
 A sample firmware has been included in the repository.
 
 ## Bill of Materials
+
+| MPN | Quantity | Unit Price (USD) | Ext. Price (USD) | Link |
+|---|---:|---:|---:|---|
+| ProMicro RP2040 | 1 | $3.23 | $3.23 | https://robu.in/product/promicro-rp2040-blackboard-proxy/ |
+| 1N4148 Diodes | 60 | $0.044 | $2.63 | https://robu.in/product/1n4148-onsemi-100v-1v10ma-4ns-200ma-do-35-switching-diodes-rohs/ |
+| 24 AWG Solid Core Black Insulated Wire | 5 | $0.10 | $0.52 | https://robu.in/product/24-awg-solid-core-insulated-wire-pvc/ |
+| 24 AWG Solid Core Red Insulated Wire | 5 | $0.10 | $0.52 | https://robu.in/product/24-awg-solid-core-insulated-wire-pvc-red/ |
+| Akko Creamy Cyan Switches (Pack of 45) | 1 | $13.57 | $13.57 | https://stackskb.com/store/akko-creamy-cyan-switch-pack-of-45-pre-order/ |
+| Black DSA Keycaps (1u) (Pack of 10) | 5 | $1.78 | $8.88 | https://neomacro.in/products/dsa-blank-keycaps?variant=51613911744790 |
+| Black DSA Keycaps (2u) (Pack of 2) | 1 | $0.94 | $0.94 | https://neomacro.in/products/dsa-blank-keycaps?variant=51613911843094 |
+| Gateron Banana Jelly Switch (Pack of 10) | 1 | $2.30 | $2.30 | https://neomacro.in/products/gateron-banana-jelly-switch?_pos=6&_sid=c3a147fde&_ss=r |
+| 3mm Laser Cut Acrylic Plate from Robu | 1 | $2.33 | $2.33 | https://robu.in/product/online-laser-cutting-service/ |
+| Shipping Charges | — | $2.00 | $2.00 | — |
+| **Total** | | | **$36.92** | |
