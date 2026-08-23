@@ -121,3 +121,12 @@ Final look
 Now, wiring diagram and firmware is left.
 
 #### Time taken - 2 hours 30 minutes for full case design.
+
+## Journal 4
+
+I completed the wiring diagram. Kinda bad but does the job. I stole the image from a vendor and then made it.
+
+<img width="926" height="796" alt="Screenshot 2026-08-23 185720" src="https://github.com/user-attachments/assets/575b5a3e-e988-4da4-b838-4a582bf5dbf4" />
+
+
+<img width="978" height="704" alt="Wiring diagram" src="https://github.com/user-attachments/assets/408d264e-bc1f-4a08-8762-451f5e1cac99" />
