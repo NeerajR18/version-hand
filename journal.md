@@ -62,3 +62,62 @@ Now, I was worried that it would be a bit messy around the final swithes on the 
 Now I need to design the bottom base, a wiring diagram and if possible a nice proto with some switches on.
 
 #### Time taken- 45 minutes to design the plate.
+
+## Journal 3
+
+Today, I finished the CAD portion. It was pretty tough to do it and took me a longer time than usual. Since handwired builds are kind of different, I followed a tutorial and reached some measurements.
+
+Before all of that, I first downloaded a step file for the switch and then added a keycap to it. 
+<img width="544" height="524" alt="image" src="https://github.com/user-attachments/assets/8f637336-95da-4060-accc-59d3a6620380" />
+
+After that I struggled a lot to make a joint on both of these, so that I could align this.
+
+Some tries later, it finally aligned from the top and I thought it was done.
+<img width="587" height="762" alt="image" src="https://github.com/user-attachments/assets/e2a5f880-963d-4660-919e-df506b7149df" />
+
+<img width="542" height="701" alt="image" src="https://github.com/user-attachments/assets/8f3292c1-1d5e-44a9-86dc-360e8894030e" />
+
+I then looked from the bottom and found out that there was a really huge offset on one side, promting me to do it again.
+<img width="628" height="490" alt="image" src="https://github.com/user-attachments/assets/c4224278-7d45-49ff-a4ef-62bffec027a8" />
+
+I then used the rectangular pattern to lay everything out 
+
+<img width="846" height="419" alt="image" src="https://github.com/user-attachments/assets/64bca1c1-a404-4169-9530-a07b6f579cae" />
+
+<img width="1226" height="497" alt="image" src="https://github.com/user-attachments/assets/d4c4bc8c-1acd-4b06-8336-383d067f59f3" />
+
+I then laid everything down except for the 2u keys, as they needed different offsets
+<img width="1368" height="470" alt="image" src="https://github.com/user-attachments/assets/d4a01793-de12-4d4d-ac15-a402dde141fb" />
+
+After the 2u keys, the bottom was looking perfect
+<img width="1457" height="549" alt="image" src="https://github.com/user-attachments/assets/96fa4d36-cf94-413b-8f95-1b436e5cc9dd" />
+
+Top view
+<img width="1016" height="656" alt="image" src="https://github.com/user-attachments/assets/ba958372-25ea-4027-babb-104dab9c358a" />
+
+Now, I moved to the base. I first made the sketch
+
+<img width="1421" height="578" alt="image" src="https://github.com/user-attachments/assets/a1d6336c-50ce-4eae-acfa-ebb5ec97d7ad" />
+
+Then extruded it with all holes 
+
+<img width="1263" height="806" alt="image" src="https://github.com/user-attachments/assets/fb8ace04-91d8-4276-a388-b427a957bde4" />
+
+Made the walls and then made the usb port
+
+<img width="826" height="527" alt="image" src="https://github.com/user-attachments/assets/45e59987-64c1-4722-9590-53ab70025ece" />
+
+<img width="643" height="399" alt="image" src="https://github.com/user-attachments/assets/fe6838bb-f17e-4939-9389-fee1330d43fe" />
+
+At this point, I thought of having the mcu board on top of the base, which had a chance that it would collide with the pins of the switches, and nobody wants to short an mcu or bend a pin, I then made a hole and recessed it inside.
+<img width="828" height="828" alt="image" src="https://github.com/user-attachments/assets/0056d5c0-c262-49b0-a996-f238e2de4bd4" />
+<img width="847" height="897" alt="image" src="https://github.com/user-attachments/assets/eb4c2c85-d26d-415f-ad54-b9bdde4facd6" />
+I also made some changes to the overall screw setup, with the bigger head part being on top and screwing into the bottom.
+<img width="847" height="897" alt="image" src="https://github.com/user-attachments/assets/57b09f48-e8b3-407e-943b-7a9b4de7b403" />
+
+Final look
+<img width="1279" height="732" alt="image" src="https://github.com/user-attachments/assets/f07e8497-e73f-4540-8cdc-5b5fceedf42d" />
+
+Now, wiring diagram and firmware is left.
+
+#### Time taken - 2 hours 30 minutes for full case design.
