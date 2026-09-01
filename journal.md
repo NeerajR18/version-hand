@@ -126,7 +126,37 @@ Now, wiring diagram and firmware is left.
 
 I completed the wiring diagram. Kinda bad but does the job. I stole the image from a vendor and then made it.
 
+
 <img width="926" height="796" alt="Screenshot 2026-08-23 185720" src="https://github.com/user-attachments/assets/575b5a3e-e988-4da4-b838-4a582bf5dbf4" />
 
 
 <img width="978" height="704" alt="Wiring diagram" src="https://github.com/user-attachments/assets/408d264e-bc1f-4a08-8762-451f5e1cac99" />
+
+#### Time taken - 15 minutes
+
+## Journal 5
+
+After the entire design process, I moved to writing the firmware. Now, I am not experienced with QMK and keymaps.
+
+This took me a lot of time because I had to setup everything and my keymap had to be made fully differently.
+
+Even though I used the built in template in QMK, I had to make some changes and then make the keymap
+
+<img width="772" height="417" alt="image" src="https://github.com/user-attachments/assets/fa3aa5b5-93af-461e-951f-fda3ed69ab6e" />
+
+I also had to make layers for this because the planck is a tiny board and nothing is possible without layers. I have never setup layers before so this was a challenge.
+
+I eventually found the function I need to switch between layers, the TT method.
+
+I the started mapping the next layer.
+
+<img width="538" height="76" alt="image" src="https://github.com/user-attachments/assets/0d8b59ba-4db7-4518-9927-417d84907046" />
+
+
+For now, I added two layers, a function row and a number row. This is a pretty experimental keymap for me, so for a basic keymap, I will stop here.
+
+<img width="1362" height="313" alt="image" src="https://github.com/user-attachments/assets/0ea8ff2d-81da-4487-ad8c-5ba1b14eebb8" />
+
+Done!
+
+### Time taken - 1 hour for writing QMK firmware.
